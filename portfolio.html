@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+	<style>
+	/* Googlefont Poppins CDN Link */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*{
+  font-family: 'Poppins', sans-serif;
+}
+	body{
+	background: linear-gradient(to right, #121212, red,);
+	/*background-color: #121212;F5F5F5*/
+	cursor: pointer;
+	}
+	.navbar{
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	height: 60px;
+	position: fixed;
+	top: 0;
+	left: 0;
+	} 
+	.nav-logo h1{
+	color: rgb(255,0,0);
+	font-size: 35px;
+	}
+	.nav-link a{
+	margin: 0 10px 0 0;
+	color: #eee;
+	font-size: 20px;
+	text-decoration: none;
+	transition: all 1s; 
+	}
+	.nav-link a:hover{
+	font-size: 24px;
+	color: #ed9d09;
+	}
+	main{
+	margin: 15% 0 0 0;
+	}
+	.home-img img{
+	width: 350px;
+	height: 350px;
+	border: 3px solid #EAF4FF;
+	border-radius: 50%;
+	float: left;
+	}
+	home-contain{
+	margin: 20px 0 0 30px;
+	}
+	h2{
+	margin-left: 50%;
+	text-align: center;
+	font-size: 30px;
+	color: orange;
+	padding: 0 0 10px 0;
+	border-bottom: 3px solid #eee;
+	width: 15%;
+	animation: enWidth 3s  linear 0s infinite;
+	}
+	@keyframes enWidth{
+	0%{
+		width: 15%;
+	}
+	100%{
+		width: 20%;
+	}
+		
+}
+	.text-one{
+	font-size: 40px;
+	color: rgb(225,0,0);
+	margin: 0 20px 0 0;
+	}
+	
+	.text-two{
+	font-size: 40px;
+	color: #eee;
+	}
+	b{
+	padding: 10px;
+	color: #0356fc;
+	font-size: 30px;
+	
+	
+	}
+	.p-two{
+	color: #eee;
+	font-size: 16px;
+	}
+	button{
+	display: block;
+	font-size: 20px;
+	padding: 10px;
+	width: 10%;
+	margin: 10px 0 0 10px;
+	border: 2px solid orange;
+	background-color: transparent;
+	border-radius: 10px;
+	color: orange;
+	transition: color 1s;
+	}
+	button:hover{
+	background-color: orange;
+	color: #eee;
+	}
+	footer{
+	width: 100%;
+	position: static;
+	margin: 30px 0 0 0;
+	text-align: center;
+	color: #eee;
+	font-size: 24px;
+	}
+	
+	</style>
+</head>
+<body>
+
+    <header>
+	<div class="navbar">
+	<div class="nav-logo">
+	<h1>Portfolio</h1>
+	</div>
+	<div class="nav-link">
+	<a href="#">Home</a>
+	<a href="#">About</a>
+	<a href="#">Service</a>
+	<a href="#">contact</a>
+	<a href="#">Skill</a>
+	</div>
+	</div>
+	</header>
+	<main>
+	<section class="home-section">
+	<div class="home-area">
+	<div class="home-img">
+	<img src="alexlama.png"alt="home-img">
+	</div>
+	<div class="home-contain">
+	<h2>About Us</h2>
+	<p class="p-one"><span class="text-one">Hi </span><span class="text-two">World!!!</span><br>
+	<b>Hello! learning a HTML,CSS & JS.</b><br>
+	</p>
+	<p class="p-two">A portfolio is a personal website that showcases your skills, projects, and achievements. It works like a digital resume where you present your work, experience, and contact information in a professional way. Portfolios are commonly used by students, developers, designers, and freelancers to impress employers or clients and demonstrate their abilities.
+</p>
+<button onclick="changeText()">click Me</button>
+
+	</div>
+	</div>
+	</section>
+	</main>
+	<br>
+	<br>
+	
+	<footer>
+	<p class="foote-p">&cpoy;2026 Design by alex tamang</p>
+	</footer>
+<script>
+ function changeText() {
+            document.querySelector(".p-two").innerHTML = "Paragraph Changed!";
+        }
+</script>
+
+
+</body>
+</html>
+
